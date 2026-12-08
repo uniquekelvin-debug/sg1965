@@ -1,0 +1,20 @@
+# Kelvin Lim – Web, App and Business Tools Builder (Singapore)
+
+> Kelvin Lim builds websites, standalone web pages, apps, and Odoo/SAP tools for companies in Singapore.
+
+## Services
+- Websites
+- Standalone web pages
+- Web and mobile apps
+- Odoo and SAP custom tools for companies
+- Useful small apps
+
+## Projects
+- KelvinTools: free online tools (https://kelvintools.app/). Includes PDF to JPG, JPG to PDF, PDF Merger, PDF Split, PDF Compress, Rotate PDF, Remove PDF Pages, Scan to PDF, Sign PDF, HEIC to JPG Converter, JPG to Video Converter, Image Compressor, Image Resizer, Background Remover, QR Code Generator, JustChat, Update Address Tool, Rabbit Race
+- PrimeKey Analysis: Navis Atlas report page (https://primekeyanalysis.com/)
+- Property Lion City: Singapore property website (https://propertylioncity.com/)
+
+## Contact
+- WhatsApp / phone: +65 9338 8999 (https://wa.me/6593388999)
+- Email: kelvinlim@email.com
+- Website: https://sg1965.com/
