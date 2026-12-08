@@ -1,20 +1,168 @@
-# Kelvin Lim – Web, App and Business Tools Builder (Singapore)
+# Kelvin Lim
 
-> Kelvin Lim builds websites, standalone web pages, apps, and Odoo/SAP tools for companies in Singapore.
+> Singapore-based builder of websites, standalone web pages, web and mobile apps, and Odoo/SAP tools. Contact directly on WhatsApp +65 9338 8999.
 
 ## Services
 - Websites
 - Standalone web pages
 - Web and mobile apps
-- Odoo and SAP custom tools for companies
-- Useful small apps
+- Odoo and SAP add-ons, reports, integrations and workflows
+- Small practical apps (calculators, converters, forms, trackers)
 
 ## Projects
-- KelvinTools: free online tools (https://kelvintools.app/). Includes PDF to JPG, JPG to PDF, PDF Merger, PDF Split, PDF Compress, Rotate PDF, Remove PDF Pages, Scan to PDF, Sign PDF, HEIC to JPG Converter, JPG to Video Converter, Image Compressor, Image Resizer, Background Remover, QR Code Generator, JustChat, Update Address Tool, Rabbit Race
-- PrimeKey Analysis: Navis Atlas report page (https://primekeyanalysis.com/)
-- Property Lion City: Singapore property website (https://propertylioncity.com/)
+- [KelvinTools](https://kelvintools.app/): 131 free online tools
+- [PrimeKey Analysis](https://primekeyanalysis.com/): one-page site for Navis Atlas
+- [Property Lion City](https://propertylioncity.com/): Singapore property website
+
+## KelvinTools: PDF and document tools
+- [PDF to JPG Converter](https://kelvintools.app/pdf-to-jpg/)
+- [JPG to PDF Converter](https://kelvintools.app/jpg-to-pdf/)
+- [PDF Merger](https://kelvintools.app/pdf-merge/)
+- [PDF Split Tool](https://kelvintools.app/pdf-split/)
+- [PDF Compressor](https://kelvintools.app/pdf-compress/)
+- [Sign PDF](https://kelvintools.app/sign-pdf/)
+- [Rotate PDF](https://kelvintools.app/rotate-pdf/)
+- [Remove PDF Pages](https://kelvintools.app/remove-pdf-pages/)
+- [Scan to PDF](https://kelvintools.app/scan-to-pdf/)
+- [Add Page Numbers to PDF](https://kelvintools.app/add-page-numbers-to-pdf/)
+- [Watermark PDF](https://kelvintools.app/watermark-pdf/)
+- [Password Protect PDF](https://kelvintools.app/password-protect-pdf/)
+- [Reorder PDF Pages](https://kelvintools.app/pdf-page-reordering/)
+- [Crop PDF](https://kelvintools.app/pdf-cropping/)
+- [PDF Crop to JPG](https://kelvintools.app/pdf-crop-to-jpg/)
+- [PDF to Text (OCR)](https://kelvintools.app/pdf-to-text-ocr/)
+- [PDF to Word Converter](https://kelvintools.app/pdf-to-word-converter/)
+- [PDF to PowerPoint Converter](https://kelvintools.app/pdf-to-powerpoint/)
+- [PDF to Excel Converter](https://kelvintools.app/pdf-to-excel/)
+- [Excel to PDF Converter](https://kelvintools.app/excel-to-pdf/)
+- [PowerPoint to PDF Converter](https://kelvintools.app/powerpoint-to-pdf/)
+- [Word to PDF Converter](https://kelvintools.app/word-to-pdf/)
+
+## KelvinTools: Photo, image and video tools
+- [HEIC to JPG Converter](https://kelvintools.app/heic-to-jpg/)
+- [Image Compressor](https://kelvintools.app/image-compressor/)
+- [Image Resizer](https://kelvintools.app/image-resize/)
+- [Background Remover](https://kelvintools.app/background-remover/)
+- [QR Code Generator](https://kelvintools.app/qr-code-generator/)
+- [Barcode Generator](https://kelvintools.app/barcode-generator/)
+- [PNG / JPG / WebP Converter](https://kelvintools.app/png-jpg-webp-converter/)
+- [Image Crop, Rotate & Flip](https://kelvintools.app/image-crop-rotate-flip/)
+- [Watermark Photo](https://kelvintools.app/add-a-watermark-photo/)
+- [Watermark Photo (Choose Position)](https://kelvintools.app/add-a-watermark-photo-specific/)
+- [Blur Tool](https://kelvintools.app/blur-tool/)
+- [Passport Photo Maker](https://kelvintools.app/passport-photo-maker/)
+- [Video to GIF](https://kelvintools.app/video-to-gif/)
+- [Video Compressor](https://kelvintools.app/video-compressor/)
+- [MP4 to MP3](https://kelvintools.app/mp4-to-mp3/)
+- [JPG to MP4](https://kelvintools.app/jpg-to-mp4/)
+
+## KelvinTools: Creative and design tools
+- [Meme Generator](https://kelvintools.app/meme-generator/)
+- [Avatar Generator](https://kelvintools.app/avatar-generator/)
+- [Pixel Art Generator](https://kelvintools.app/pixel-art-generator/)
+- [Poster Maker](https://kelvintools.app/poster-maker/)
+- [Thumbnail Generator](https://kelvintools.app/thumbnail-generator/)
+- [Fancy Text Generator](https://kelvintools.app/fancy-text-generator-ig/)
+
+## KelvinTools: Singapore property, tax and money calculators
+- [CPF Take-Home Pay Calculator](https://kelvintools.app/cpf-take-home-pay-calculator/)
+- [Income Tax Calculator](https://kelvintools.app/income-tax-calculator/)
+- [Salary & Bonus Calculator](https://kelvintools.app/salary-raise/)
+- [GST Calculator](https://kelvintools.app/gst-calculator/)
+- [HDB Loan Calculator](https://kelvintools.app/hdb-loan-calculator/)
+- [Condo Loan Calculator](https://kelvintools.app/condo-loan-calculator/)
+- [Stamp Duty Calculator](https://kelvintools.app/stamp-duty-calculator/)
+- [SSD Calculator](https://kelvintools.app/ssd-calculator/)
+- [Rental Yield Calculator](https://kelvintools.app/rental-yield-calculator/)
+- [TDSR / MSR Calculator](https://kelvintools.app/tdsr-msr-calculator/)
+- [Car Loan & COE Cost Calculator](https://kelvintools.app/car-loan-coe-cost/)
+- [CPF Loan Calculator](https://kelvintools.app/cpf-housing-usage/)
+- [Compound Savings Calculator](https://kelvintools.app/compound-interest-and-savings-calculator/)
+- [Retirement Savings Calculator](https://kelvintools.app/retirement-savings-calculator/)
+- [Discount Percentage Calculator](https://kelvintools.app/discount-calculator/)
+- [Currency Converter](https://kelvintools.app/currency-converter/)
+- [SGD to MYR Converter](https://kelvintools.app/sgd-to-myr/)
+- [Split Bill Calculator](https://kelvintools.app/split-bill-calculator/)
+
+## KelvinTools: Stock market daily updates
+- [SGX Daily Updates](https://kelvintools.app/sgx-daily-updates/)
+- [NYSE Daily Updates](https://kelvintools.app/nyse-daily-updates/)
+- [Nasdaq Daily Updates](https://kelvintools.app/nasdaq-daily-updates/)
+- [TSE Daily Updates](https://kelvintools.app/tse-daily-updates/)
+- [HKEX Daily Updates](https://kelvintools.app/hkex-daily-updates/)
+- [LSE Daily Updates](https://kelvintools.app/lse-daily-updates/)
+
+## KelvinTools: Work, dates and everyday tools
+- [Public Holidays Planner](https://kelvintools.app/public-holidays-planner/)
+- [Working Days Calculator](https://kelvintools.app/working-days-calculator/)
+- [Leave and Overtime Calculator](https://kelvintools.app/leave-and-overtime-calculator/)
+- [Age & Date Calculator](https://kelvintools.app/age-and-date-calculator/)
+- [Percentage Calculator](https://kelvintools.app/percentage-calculator/)
+- [Time Zone Converter](https://kelvintools.app/timezone-converter/)
+- [Units Converter](https://kelvintools.app/unit-converter/)
+- [Word Counter](https://kelvintools.app/word-count/)
+- [Password Generator](https://kelvintools.app/password-generator/)
+- [Text Case Converter](https://kelvintools.app/text-case-converter/)
+- [Remove Duplicate Lines](https://kelvintools.app/remove-duplicate-lines/)
+- [Web Page Tally Numbers](https://kelvintools.app/webpage-tally-numbers/)
+- [Privacy Cleaner](https://kelvintools.app/privacy-cleaner/)
+- [Invoice Generator](https://kelvintools.app/invoice-generator/)
+- [Quotation Maker](https://kelvintools.app/quotation/)
+- [Number Plate Checker](https://kelvintools.app/singapore-number-plate-checker/)
+- [Number Plate Scanner](https://kelvintools.app/number-plate-scanner/)
+- [Update Address Tool](https://kelvintools.app/update-address/)
+- [JustChat](https://justchat.unique-kelvin.workers.dev/)
+- [SheetSense](https://kelvintools.app/sheet-sense/)
+
+## KelvinTools: Teacher and student tools
+- [Random Team Maker](https://kelvintools.app/random-team-maker/)
+- [Random Name Picker](https://kelvintools.app/random-name-picker/)
+- [Group Maker](https://kelvintools.app/group-maker/)
+- [Classroom Timer](https://kelvintools.app/classroom-timer/)
+- [Worksheet Generator](https://kelvintools.app/worksheet-generator/)
+- [Word Search](https://kelvintools.app/word-search/)
+- [Bingo Card Generator](https://kelvintools.app/bingo-card-generator/)
+- [Report Comment Helper](https://kelvintools.app/report-comment-helper/)
+- [Grade Calculator](https://kelvintools.app/grade-calculator/)
+- [Rubric Builder](https://kelvintools.app/rubric-builder/)
+- [Timetable Maker](https://kelvintools.app/timetable-maker/)
+- [Certificate Maker](https://kelvintools.app/certificate-maker/)
+- [Seating Chart Maker](https://kelvintools.app/seating-chart-maker/)
+- [Two Truths and a Lie](https://kelvintools.app/two-truths-and-a-lie/)
+- [Would You Rather](https://kelvintools.app/would-you-rather/)
+- [Pomodoro Study Timer](https://kelvintools.app/pomodoro-study-timer/)
+- [Flashcard Maker](https://kelvintools.app/flashcard-maker/)
+- [Study Timer](https://kelvintools.app/study-timer/)
+- [Exam Score Predictor](https://kelvintools.app/exam-score-predictor/)
+- [Chemical Equation Balancer](https://kelvintools.app/chem-balancer/)
+- [Math Solver](https://kelvintools.app/math-solver/)
+- [Python MCQ](https://kelvintools.app/python-questions/)
+- [Python MCQ (Hard)](https://kelvintools.app/python-questions-hard/)
+- [Python MCQ (Difficult)](https://kelvintools.app/python-questions-difficult/)
+- [RStudio MCQ](https://kelvintools.app/rstudio/)
+
+## KelvinTools: AI writing and idea tools
+- [AI Resume Builder](https://kelvintools.app/ai-resume-builder/)
+- [AI Cover Letter Writer](https://kelvintools.app/ai-cover-letter/)
+- [AI Email Writer](https://kelvintools.app/ai-email-writer/)
+- [AI Social Media Caption](https://kelvintools.app/ai-social-media-caption/)
+- [AI Business Name Generator](https://kelvintools.app/ai-business-name/)
+- [Photo Analyzer](https://kelvintools.app/photo-analyzer/)
+- [Business Idea Generator](https://kelvintools.app/business-idea/)
+- [Roast My Startup](https://kelvintools.app/roast-my-startup/)
+
+## KelvinTools: Games and fun
+- [Duck Race](https://kelvintools.app/duck-race-selector/)
+- [Horse Race](https://kelvintools.app/horse-race-selector/)
+- [Tortoise Race](https://kelvintools.app/tortoise-race-selector/)
+- [Rabbit Race](https://kelvintools.app/rabbit-race/)
+- [Spin the Wheel](https://kelvintools.app/spin-the-wheel/)
+- [Random Excuse Generator](https://kelvintools.app/random-excuse/)
+- [AI Fortune Cookie](https://kelvintools.app/ai-fortune-cookie/)
+- [Chinese Chess (Xiangqi)](https://kelvintools.app/chinese-chess/)
+- [Chess](https://kelvintools.app/chess/)
+- [Checkers](https://kelvintools.app/checkers/)
 
 ## Contact
-- WhatsApp / phone: +65 9338 8999 (https://wa.me/6593388999)
+- WhatsApp: https://wa.me/6593388999
 - Email: kelvinlim@email.com
-- Website: https://sg1965.com/
